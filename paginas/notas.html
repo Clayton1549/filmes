@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notas de filmes</title>
+    <link rel="stylesheet" type="text/css" href="../materialize-v1.0.0/materialize/css/materialize.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" type="text/css" href="../css/filmes.css">
+    <link rel="icon" type="image/png" href="../img/icon.png">
+</head>
+<body>
+   <header>
+     <nav>
+       <div class="nav-wrapper">
+         <a href="#!" class="brand-logo"><img src="../img/logo.png" alt="logo do site"></a>
+         <a href="#" data-target="mobile-demo" class="sidenav-trigger"><i class="material-icons">menu</i></a>
+        
+         <ul class="right hide-on-med-and-down">
+           <li><a href="../index.html">Início</a></li>
+            <li class="active"><a href="notas.html">Notas</a></li>
+            <li><a href="galeria.html"> Galeria</a></li>
+         </ul>
+      </div>
+   </nav>
+ 
+   <ul class="sidenav" id="mobile-demo">
+     <li><a href="../index.html">Início</a></li>
+     <li class="active"><a href="notas.html">Notas</a></li>
+     <li><a href="galeria.html">Galeria</a></li>
+ </ul>
+  </header>
+
+   <main>
+    <section class="container">
+    <h1 class="green-text">Digite o nome de um filme:</h1>  
+    <h2 class="green-text">Consulte: </h2>
+     <div class="row">
+      <div class="col s12">
+       <div class="row">
+        <div class="input-field col s6">
+          <label for="filme">Nome do filme</label>
+          <input type="text" id="filme">
+         <span class="helper-text" data-error="wrong" data-success="right">Buscar filme</span>
+         </div>
+       </div>
+      <button onclick="buscarFilme()" class="btn waves-effect waves-light" type="button" name="action">Buscar
+         <i class="material-icons right">send</i>
+      </button>
+   </div>
+</div>
+
+  <div id="resultado"></div>
+</section>
+   </main>
+    <footer class="page-footer">
+     <div class="container">
+        <div class="row">
+          <div class="col l6 s12">
+            <h3 class="white-text">Filmes</h3>
+              <p class="grey-text text-lighten-4">Melhores filmes de todos os tempos.</p>
+            </div>
+        <div class="col l4 offset-l2 s12">
+             <h3 class="white-text">Links</h3>
+            <ul>
+              <li><a class="grey-text text-lighten-3 link-efeito" href="https://github.com/Clayton1549" rel="noopener noreferrer" target="_blank">GitHub</a></li>
+            </ul>
+             </div>
+         </div>
+      </div>
+          <div class="footer-copyright">
+            <div class="container">
+            © <span class="data"></span> Todos os direitos reservados
+           </div>
+        </div>
+    </footer>
+
+    <script src="../materialize-v1.0.0/materialize/js/materialize.min.js"></script>
+    <script type="module" src="../netlify/functions/buscar-filme.mjs"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function() {
+       var elems = document.querySelectorAll(".sidenav");
+       M.Sidenav.init(elems, {});
+      });
+     
+  </script>
+  <script src="../js/data.js"></script>
+    
+    
+</body>
+</html>

@@ -1,0 +1,27 @@
+ nav {
+    background-color: blue !important;
+}
+.link-efeito:hover {
+    text-decoration: underline;
+}
+.card-content {
+    background-color: lightgrey;
+}
+
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.video-responsivo {
+ width: 100%;
+ aspect-ratio: 16 /9;
+ height: auto;
+ border: 0;
+}
+.imagem-responsiva {
+    width: 100%;
+}
+footer {
+    background-color: blue !important;
+}
